@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Missão Agro Verde</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ☁️ NUVENS ANIMADAS -->
+
+
+<div class="banner-pixel">
+    <img src="fazenda-pixel.png" alt="Fazenda Pixel Art" class="banner-imagem">
+</div>
+
+<div class="container">
+
+    <div id="inicio">
+
+    <h1 class="titulo-jogo">Missão Agro Verde</h1>
+
+    <h3>🌾 Agro forte, futuro sustentável 🌍</h3>
+
+    <div class="npc">
+        🦉 AGRICULTOR SÁBIO
+
+        <p>
+            "Sua missão é desenvolver uma fazenda produtiva sem destruir a natureza!"
+        </p>
+    </div>
+
+    <p>
+        Você herdou uma fazenda da sua família e recebeu uma grande missão: produzir alimentos de qualidade sem prejudicar o meio ambiente. Ao longo do jogo, suas decisões afetarão a produção agrícola, a sustentabilidade e o futuro da propriedade.
+    </p>
+
+    <button onclick="tocarClique(); iniciarJogo()">
+        🚜 Começar Jornada
+    </button>
+
+    <div class="dica">
+        💡 Dica: As melhores fazendas são aquelas que conseguem produzir bem sem esgotar os recursos naturais.
+    </div>
+
+</div>
+
+    <div id="jogo" style="display:none;">
+
+        <h2 id="progresso"></h2>
+
+        <progress id="barra" value="0" max="5"></progress>
+
+        <div class="pergunta-card">
+            <h3 id="pergunta"></h3>
+        </div>
+
+        <div class="botoes">
+            <button id="opcao1"></button>
+            <button id="opcao2"></button>
+        </div>
+
+        <p id="mensagem"></p>
+
+        <h3>🌾 Produção: <span id="producao">0</span></h3>
+
+        <div class="barra-area">
+            <div class="barra-fundo">
+                <div class="barra-preenchimento" id="barraProducao"></div>
+            </div>
+        </div>
+
+        <h3>🌱 Sustentabilidade: <span id="sustentabilidade">0</span></h3>
+
+        <div class="barra-area">
+            <div class="barra-fundo">
+                <div class="barra-preenchimento" id="barraSustentabilidade"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="resultado" style="display:none;">
+
+        <h2>🏆 Resultado Final</h2>
+
+        <h3>🌾 Produção: <span id="producaoFinal"></span></h3>
+        <h3>🌱 Sustentabilidade: <span id="sustentabilidadeFinal"></span></h3>
+
+        <h2 id="tituloFinal"></h2>
+
+        <div id="medalha"></div>
+
+        <p>
+            Parabéns! Suas decisões mostraram como é possível unir produção agrícola e preservação ambiental.
+        </p>
+
+        <div id="curiosidades">
+            <h3>📚 Você sabia?</h3>
+            <p>💧 A irrigação por gotejamento pode economizar até 50% de água.</p>
+            <p>🌱 A rotação de culturas melhora a fertilidade do solo.</p>
+            <p>🐞 O controle biológico reduz o uso de agrotóxicos.</p>
+        </div>
+
+        <div id="certificado">
+            <h3>🏆 Certificado de Conclusão</h3>
+            <p>
+                Certificamos que o jogador concluiu com sucesso a Missão Agro Verde, demonstrando conhecimento sobre agricultura sustentável, produção responsável e preservação ambiental.
+            </p>
+
+            <p>
+                🌱 Construindo um futuro melhor para o campo brasileiro.
+            </p>
+        </div>
+
+        <button onclick="location.reload()">
+            🔄 Jogar Novamente
+        </button>
+
+    </div>
+
+</div>
+
+<footer>
+    <hr>
+    <p>Projeto desenvolvido por Victor Thiago para o Concurso Agrinho 2026.</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+<audio id="somClique" src="click.mp3"></audio>
+<audio id="somAmbiente" src="ambient.mp3" loop></audio>
+<audio id="somVitoria" src="win.mp3"></audio>
+</body>
+</html>
